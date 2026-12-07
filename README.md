@@ -22,8 +22,6 @@ UCI Bank Marketing dataset, file `bank-additional-full.csv` (41,188 contacts, 20
 - Source: https://archive.ics.uci.edu/dataset/222/bank+marketing
 - Moro, S., Rita, P., & Cortez, P. (2014). *Bank Marketing* [Data set]. UCI Machine Learning Repository. https://doi.org/10.24432/C5K306
 
-The CSV is included in `data/`. If it is missing, download the dataset from the link above, extract `bank-additional-full.csv` and place it in `data/`.
-
 ## How to reproduce
 
 1. Install Python 3.9 or later and the required packages (scikit-learn 1.2 or later is needed):
@@ -36,7 +34,7 @@ The CSV is included in `data/`. If it is missing, download the dataset from the 
 3. Open the notebook and choose **Restart and Run All**:
 
    ```
-   jupyter notebook APM1220_FA7_<Surname>.ipynb
+   jupyter notebook APM1220_FA7_Group5.ipynb
    ```
 
 All results are reproducible: the random seed is fixed (`SEED = 42`), and the notebook saves its figures to `figures/` automatically.
