@@ -1,4 +1,4 @@
-# APM1220_FA7_<Surname>
+# APM1220_FA7_Group5
 
 **Course:** APM1220 | **Author:** Fe Benito, Emmanuel; Santiago, Owen | **Assessment:** Formative Assessment 7
 
